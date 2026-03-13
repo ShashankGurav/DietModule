@@ -1,8 +1,67 @@
 {
- "rice": {"cal":130,"protein":2.7,"carbs":28,"fat":0.3},
- "dal": {"cal":116,"protein":9,"carbs":20,"fat":0.4},
- "paneer": {"cal":265,"protein":18,"carbs":5,"fat":20},
- "chapati": {"cal":120,"protein":3,"carbs":20,"fat":3},
- "idli": {"cal":39,"protein":2,"carbs":8,"fat":0.2},
- "dosa": {"cal":168,"protein":4,"carbs":27,"fat":3.7}
+"rice":{"cal":130,"protein":2.7,"carbs":28,"fat":0.3},
+"brown rice":{"cal":112,"protein":2.6,"carbs":23,"fat":0.9},
+"jeera rice":{"cal":150,"protein":3,"carbs":27,"fat":4},
+"biryani":{"cal":290,"protein":11,"carbs":40,"fat":9},
+
+"chapati":{"cal":120,"protein":3,"carbs":20,"fat":3},
+"paratha":{"cal":260,"protein":6,"carbs":30,"fat":14},
+"naan":{"cal":300,"protein":9,"carbs":45,"fat":8},
+"poori":{"cal":296,"protein":6,"carbs":38,"fat":13},
+"bhatura":{"cal":350,"protein":7,"carbs":45,"fat":16},
+
+"idli":{"cal":39,"protein":2,"carbs":8,"fat":0.2},
+"dosa":{"cal":168,"protein":4,"carbs":27,"fat":3.7},
+"masala dosa":{"cal":230,"protein":5,"carbs":35,"fat":7},
+"uttapam":{"cal":180,"protein":5,"carbs":30,"fat":4},
+"upma":{"cal":180,"protein":4,"carbs":28,"fat":6},
+"poha":{"cal":130,"protein":2,"carbs":25,"fat":3},
+
+"dal":{"cal":116,"protein":9,"carbs":20,"fat":0.4},
+"dal tadka":{"cal":140,"protein":8,"carbs":18,"fat":4},
+"dal makhani":{"cal":230,"protein":9,"carbs":18,"fat":15},
+"rajma":{"cal":127,"protein":8.7,"carbs":22.8,"fat":0.5},
+"chole":{"cal":164,"protein":8.9,"carbs":27.4,"fat":2.6},
+
+"paneer":{"cal":265,"protein":18,"carbs":5,"fat":20},
+"paneer curry":{"cal":200,"protein":10,"carbs":6,"fat":16},
+"paneer butter masala":{"cal":300,"protein":11,"carbs":10,"fat":25},
+"palak paneer":{"cal":220,"protein":12,"carbs":7,"fat":17},
+"paneer tikka":{"cal":240,"protein":18,"carbs":4,"fat":17},
+
+"bhindi":{"cal":90,"protein":3,"carbs":10,"fat":4},
+"aloo sabzi":{"cal":150,"protein":3,"carbs":28,"fat":3},
+"baingan bharta":{"cal":120,"protein":2,"carbs":10,"fat":7},
+"gobi masala":{"cal":110,"protein":3,"carbs":12,"fat":5},
+"cabbage sabzi":{"cal":80,"protein":2,"carbs":10,"fat":3},
+"mixed vegetable":{"cal":100,"protein":3,"carbs":12,"fat":4},
+
+"papad":{"cal":371,"protein":22,"carbs":60,"fat":3},
+"samosa":{"cal":262,"protein":4,"carbs":31,"fat":14},
+"kachori":{"cal":290,"protein":6,"carbs":30,"fat":16},
+"pakora":{"cal":312,"protein":8,"carbs":30,"fat":17},
+"vada pav":{"cal":290,"protein":7,"carbs":34,"fat":14},
+"pav bhaji":{"cal":231,"protein":5,"carbs":32,"fat":9},
+
+"butter chicken":{"cal":490,"protein":25,"carbs":8,"fat":40},
+"chicken curry":{"cal":240,"protein":20,"carbs":4,"fat":16},
+"tandoori chicken":{"cal":265,"protein":27,"carbs":2,"fat":15},
+"chicken tikka":{"cal":200,"protein":23,"carbs":2,"fat":10},
+
+"egg":{"cal":155,"protein":13,"carbs":1.1,"fat":11},
+"omelette":{"cal":190,"protein":12,"carbs":2,"fat":15},
+"boiled egg":{"cal":155,"protein":13,"carbs":1,"fat":11},
+
+"curd":{"cal":61,"protein":3,"carbs":5,"fat":3},
+"raita":{"cal":80,"protein":4,"carbs":6,"fat":4},
+"lassi":{"cal":150,"protein":5,"carbs":20,"fat":6},
+
+"banana":{"cal":89,"protein":1.1,"carbs":23,"fat":0.3},
+"apple":{"cal":52,"protein":0.3,"carbs":14,"fat":0.2},
+"orange":{"cal":47,"protein":0.9,"carbs":12,"fat":0.1},
+"mango":{"cal":60,"protein":0.8,"carbs":15,"fat":0.4},
+"pineapple":{"cal":50,"protein":0.5,"carbs":13,"fat":0.1},
+
+"tea":{"cal":40,"protein":1,"carbs":6,"fat":1},
+"coffee":{"cal":30,"protein":1,"carbs":5,"fat":1}
 }
