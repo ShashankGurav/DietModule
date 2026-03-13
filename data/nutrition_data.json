@@ -1,0 +1,8 @@
+{
+ "rice": {"cal":130,"protein":2.7,"carbs":28,"fat":0.3},
+ "dal": {"cal":116,"protein":9,"carbs":20,"fat":0.4},
+ "paneer": {"cal":265,"protein":18,"carbs":5,"fat":20},
+ "chapati": {"cal":120,"protein":3,"carbs":20,"fat":3},
+ "idli": {"cal":39,"protein":2,"carbs":8,"fat":0.2},
+ "dosa": {"cal":168,"protein":4,"carbs":27,"fat":3.7}
+}
